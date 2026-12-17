@@ -35,7 +35,7 @@
 		"prettier-plugin-svelte": "^3.5.1",
 		"svelte": "^5.55.7",
 		"tailwindcss": "^4.2.1",
-		"vite": "^7.3.2",
+		"vite": "^7.3.8",
 		"vite-plugin-pwa": "^1.2.0"
 	}
 }
